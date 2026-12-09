@@ -6,7 +6,7 @@ from telebot import types
 TOKEN = os.getenv("BOT_TOKEN")
 bot = telebot.TeleBot(TOKEN)
 
-CHANNEL = "https://t.me/+Eh9H2MVuXs04MzNi"
+CHANNEL = "https://t.me/+IsSCNrnDwHozNjFi"
 
 @bot.message_handler(commands=["start"])
 def start(message):
